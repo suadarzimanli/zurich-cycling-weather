@@ -3,7 +3,7 @@
 Fifteen years of open bicycle, pedestrian and car counts from Zurich, Switzerland, joined with ten-minute weather records. The study asks whether rain, cold and heat still keep people off their bicycles as much as they used to, whether the change is specific to cycling, and what happens to car traffic on rainy days.
 
 **Web app:** https://suadarzimanli.github.io/zurich-cycling-weather/
-**Paper:** preprint coming soon
+**Paper:** under review at Transportation Research Part A (manuscript available on request)
 
 ## Key results
 
